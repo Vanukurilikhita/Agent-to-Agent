@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vector databases / embeddings
+chroma_db/
+*.sqlite3
+
+# Excel / CSV files (tickets, outputs)
+*.xlsx
+*.csv
+
+# Node / frontend (if any later)
+node_modules/
+
+# IDE settings
+.vscode/
+.idea/
